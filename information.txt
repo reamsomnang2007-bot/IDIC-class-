@@ -1,0 +1,6 @@
+Name : Ream Somnang
+Gender : Male
+Age : 19
+Course : Python
+Major : Information Technology Engineering
+Degree : Bachelor's DegreeContact : 0987654321

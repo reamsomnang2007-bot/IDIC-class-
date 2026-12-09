@@ -1,0 +1,3 @@
+Hello, World!
+I am learning python.
+Welcome to Cambodia!
